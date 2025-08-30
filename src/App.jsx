@@ -2,12 +2,12 @@ import React, { useEffect, useMemo, useState } from "react";
 
 // Demo data
 const MENU = [
-  { id: 1, name: "Margherita Pizza", price: 299, img: "https://images.unsplash.com/photo-1601924574639-63176f06b9aa?q=80&w=800&auto=format&fit=crop" },
-  { id: 2, name: "Veg Burger", price: 149, img: "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=800&auto=format&fit=crop" },
-  { id: 3, name: "Paneer Tikka", price: 259, img: "https://images.unsplash.com/photo-1604909052743-88b3899e7e6b?q=80&w=800&auto=format&fit=crop" },
-  { id: 4, name: "Masala Dosa", price: 179, img: "https://images.unsplash.com/photo-1625944529203-4b199ae6b71d?q=80&w=800&auto=format&fit=crop" },
-  { id: 5, name: "Chicken Biryani", price: 329, img: "https://images.unsplash.com/photo-1604908554115-862dbe3f4c49?q=80&w=800&auto=format&fit=crop" },
-  { id: 6, name: "Cold Coffee", price: 99, img: "https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=800&auto=format&fit=crop" },
+  { id: 1, name: "Margherita Pizza", price: 299, img: "https://ohsweetbasil.com/wp-content/uploads/four-cheese-margherita-pizza-recipe-12-scaled-1400x2100.jpg" },
+  { id: 2, name: "Veg Burger", price: 149, img: "https://tse3.mm.bing.net/th/id/OIP.Lpb5CLKfS2RXOdNoAmq-9AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" },
+  { id: 3, name: "Paneer Tikka", price: 259, img: "https://bing.com/th?id=OSK.28a119c5584801678eb3c4b0f0d9ed2a" },
+  { id: 4, name: "Masala Dosa", price: 179, img: "https://tse1.explicit.bing.net/th/id/OIP.Df0V1RgHsnhrxZ1ZrDZQfwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" },
+  { id: 5, name: "Chicken Biryani", price: 329, img: "https://pics.craiyon.com/2023-07-08/b33f3ecbb22249eb828b3b83baeeada4.webp" },
+  { id: 6, name: "Cold Coffee", price: 99, img: "https://healthpointnutrijuice.com/wp-content/uploads/2023/10/cold-coffee-f-2.jpg" },
 ];
 
 const INR = new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 });
